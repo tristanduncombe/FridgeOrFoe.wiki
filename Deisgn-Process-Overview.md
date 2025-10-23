@@ -1,10 +1,6 @@
-## Establishing Requirements 
-
-## Research & Data Collection
-
 ## Conference Poster & Promotional Materials
 
-## Evaluations
+## Link To Deployed Version
 
 ## Summary
 what is the problem/opportunity space and how did you address it?
