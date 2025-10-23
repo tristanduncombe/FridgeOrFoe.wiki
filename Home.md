@@ -1,1 +1,11 @@
-Welcome to the FridgeOrFoe wiki!
+## Research & Data Collection
+
+## Establishing Requirements 
+
+## Design Activities 
+
+## Construction 
+
+## Evaluation 
+
+## Refinement 
