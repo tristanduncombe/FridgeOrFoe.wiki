@@ -1,1 +1,25 @@
-test
+## Ethical Considerations
+
+### 1. Camera Presence and User Awareness
+Users must be clearly informed when camera-based sensing is active. This is achieved by displaying a live camera feed on the interface whenever the system is engaged, providing immediate visual confirmation that image capture is occurring.
+
+### 2. Ambient Capture and Privacy Protection
+Camera systems may inadvertently record bystanders or environmental details beyond the intended subject. To mitigate this, the camera’s field of view has been deliberately narrowed to focus solely on the user’s interaction zone, reducing the likelihood of unintended data capture.
+
+### 3. Data Minimization and Security
+In alignment with privacy best practices, the system stores only essential data. Specifically:
+- One reference image is retained for slot access verification.
+- Pose-based comparisons are conducted using extracted position vectors rather than full video or image sequences.
+- All stored data is secured using appropriate encryption and access controls.
+
+### 4. Voluntary Participation and Consent
+User participation in the camera-based access system is strictly opt-in. The camera is activated only when the user initiates an interaction—such as selecting “take out” or “put in”—ensuring that no passive or background recording occurs without explicit user intent.
+
+### 5. Fairness in Pose Recognition
+The system is designed to accommodate a wide range of body types, mobility levels, and cultural gesture norms. Care is taken to select pose recognition models that have been evaluated for fairness and inclusivity, avoiding algorithms with known biases or discriminatory performance across demographic groups.
+
+### 6. Accessibility and Edge Cases
+Recognizing that users may have physical disabilities or limitations, the pose recognition algorithm is calibrated to allow for reasonable variation in gesture execution. This ensures that minor discrepancies or non-standard poses do not result in exclusion or access failure.
+
+### 7. Ethical Training Data Use
+The underlying AI models must be trained on diverse datasets that reflect a broad spectrum of human appearances and behaviors. Particular attention is paid to avoiding datasets that reinforce racial, gender, or cultural biases. The selection of models and training sources is guided by ethical AI principles and documented fairness benchmarks.
