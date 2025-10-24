@@ -1,5 +1,3 @@
-## Ethical Considerations
-
 ### 1. Camera Presence and User Awareness
 Users must be clearly informed when camera-based sensing is active. This is achieved by displaying a live camera feed on the interface whenever the system is engaged, providing immediate visual confirmation that image capture is occurring.
 
