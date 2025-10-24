@@ -1,5 +1,8 @@
 ## Conference Poster & Promotional Materials
-[text](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/Fridge%20or%20Foe%20Diagram.jpg)
+
+[Link to diagram in Github Repo](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/Fridge%20or%20Foe%20Diagram.jpg)
+
+[Link to poster](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/A2%20Portrait%20Poster.pdf)
 ## Link To Deployed Version
 
 ## Summary
