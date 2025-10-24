@@ -1,5 +1,5 @@
 ## Conference Poster & Promotional Materials
-![alt](url)
+[text](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/Fridge%20or%20Foe%20Diagram.jpg)
 ## Link To Deployed Version
 
 ## Summary
