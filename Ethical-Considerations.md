@@ -14,7 +14,7 @@ In alignment with privacy best practices, the system stores only essential data.
 User participation in the camera-based access system is strictly opt-in. The camera is activated only when the user initiates an interaction—such as selecting “take out” or “put in”—ensuring that no passive or background recording occurs without explicit user intent.
 
 ### 5. Fairness in Pose Recognition
-The system is designed to accommodate a wide range of body types, mobility levels, and cultural gesture norms. Care is taken to select pose recognition models that have been evaluated for fairness and inclusivity, avoiding algorithms with known biases or discriminatory performance across demographic groups.
+The system is designed to accommodate a wide range of body types, mobility levels, and cultural gesture norms. Care is taken to select pose recognition models that have been evaluated for fairness and inclusivity, avoiding algorithms with known biases or discriminatory performance across demographic groups. The final chosen system was MediaPipe after researching if it fits our use case and criteria. https://ai.google.dev/edge/mediapipe/solutions/guide
 
 ### 6. Accessibility and Edge Cases
 Recognizing that users may have physical disabilities or limitations, the pose recognition algorithm is calibrated to allow for reasonable variation in gesture execution. This ensures that minor discrepancies or non-standard poses do not result in exclusion or access failure.
