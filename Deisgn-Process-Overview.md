@@ -38,4 +38,53 @@ how did you tackle this problem? Use images and extended captions to explain
 the design process and how your ideas evolved. Mention any limitations and relevant
 theory.
 
+### Research 
+Our process began with both contextual user research and academic literature review. We surveyed usage habits of fridges across the UQ campus, noting which fridges saw the most use and when. Academic research focused on:
+* Embodied Interaction (Dourish, 2001): Encourages intuitive, physical engagement with technology.
+* Design for Trust (Söderberg, 2021): Emphasizes transparency and visible cues to promote shared responsibility.
+* Communal Fridge Studies: Suggest that success depends on social signaling and mutual respect, not just strict access control.
+
+TODO: Can we have an image of like a collage of surveys?
+
+### Prototyping and Iterative Design 
+Our design process was highly iterative, moving through three main prototype stages:
+Iteration 1: Roleplay / Mock-Up
+We started with a low-tech, acted scenario using a real fridge. Participants imagined performing gestures to unlock it, which encouraged creative interpretation without technical constraints.
+TODO: Add Image of participants roleplaying gesture-based access & Caption
+
+Iteration 2: Cardboard Low-Fidelity Prototype
+Next, we built a wireframe prototype. This allowed users to test form, placement, and interaction flow. Feedback led us to probe deeper into trust, body language, and accessibility.
+TODO: Add image of wireframe prototype
+
+Iteration 3: Functional Prototype
+Our final prototype was a full-scale build with an integrated screen, locking mechanism, and a Raspberry Pi-based gesture recognition system using machine learning. This enabled realistic testing of the gesture-to-unlock interaction.
+TODO: Add image of people using our demo from the day or just an image from the day
+
+Future Evolution of Design
+As our design evolved, we identified key opportunities for improvement:
+
+Individual Doors for Each Slot:
+Rather than a single fridge door, we envisioned a system where each slot in the 3x3 fridge grid has its own door. This would allow users to secure their food independently, reducing confusion and enhancing accountability. It also supports more granular access control, aligning with feedback about ownership and privacy.
+
+Customizable Displays for Each Slot:
+We also wanted to add a customizable display above each slot. This would allow users to personalize their storage space, display messages, or share access codes. Such displays could foster social interaction and make the system more playful and engaging.
+
+### Design Evolution & Key Insights 
+User testing and research directly shaped our design:
+* Chained Gestures: Introduced for improved security and to reduce gesture “theft.”
+* Front-Facing Screen: Added for clear feedback and transparency, aligning with trust-building principles.
+* Sound and Light Cues: Implemented to create a more responsive, human-like interaction loop.
+* Physical Presence: Refined based on embodied interaction theory to enhance the performative nature of gesture input.
+
+### Ethics, Privacy & Limitations 
+Ethical considerations were central throughout:
+* Transparency: Clear communication about data collection and its purpose.
+* User Control: Participants could control visibility and identity.
+* Privacy Adjustments: Chained gestures for security, no unnecessary personal data collection, and automatic deletion of item photos once food is removed.
+
+Limitations:
+* Some users were uneasy about gesture visibility and potential imitation.
+* Concerns about names/photos being displayed with stored items.
+* The system may not be suitable for environments with very low mutual trust (e.g., prisons, fully public spaces).
+
 ## Who did what
