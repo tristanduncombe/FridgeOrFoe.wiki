@@ -1,6 +1,8 @@
-Persona 1: Morgan – The Privacy-Seeker
+## Persona 1: Morgan – The Privacy-Seeker
 Background:
+
 Morgan is a postgraduate student who often eats alone in communal university spaces. They value privacy and prefer not to draw attention to themselves, especially in public settings.
+
 Goals & Needs:
 
 Secure food storage without public exposure.
@@ -15,8 +17,9 @@ Worries about others mimicking gestures.
 Finds complex locking mechanisms awkward.
 
 
-Persona 2: Sam – The Social Connector
+## Persona 2: Sam – The Social Connector
 Background:
+
 Sam is an undergraduate who enjoys group study sessions and sharing food with friends. Outgoing and playful, Sam likes technology that enables social interaction.
 Goals & Needs:
 
@@ -31,7 +34,8 @@ Mild embarrassment in public, but values social sharing.
 Wants the fridge experience to be quick and easy.
 
 
-Persona 3: Taylor – The Practical Organizer
+## ## Persona 3: Taylor – The Practical Organizer
+
 Background:
 Taylor is a busy student who values efficiency and clarity. Open to new ideas, Taylor prefers systems that don’t add unnecessary steps to daily routines.
 Goals & Needs:
