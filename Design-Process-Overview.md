@@ -1,94 +1,32 @@
 ## Conference Poster & Promotional Materials
 
-[Link to diagram in Github Repo](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/Fridge%20or%20Foe%20Diagram.jpg)
+[Link to diagram in Github Repo](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/Fridge%20or%20Foe%20Diagram.jpg)
 
-[Link to poster](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/A2%20Portrait%20Poster.pdf)
+[Link to poster](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/posters/A2%20Portrait%20Poster.pdf)
 
 [Link to KickStarter video](https://www.youtube.com/watch?v=kCmjvBH8Df4)
 ## Link To Deployed Version
 
 ## Summary
-TODO: REMOVE WHEN DONE [what is the problem/opportunity space and how did you address it?]
-### Problem and Opportunity Space 
-**The problem:** shared fridges in communal eating areas suffer from petty food theft and low social interaction; people often sit alone looking at phones rather than engaging with others. The is also an issue with identifying who owns what.
+Shared fridges in communal eating areas often suffer from petty food theft and low social interaction. People tend to sit alone, absorbed in their phones, and there’s frequent confusion about food ownership. This project set out to transform the fridge from a mere utility into a social focal point—deterring casual theft while encouraging playful, meaningful interaction around food.
 
-**The opportunity:** design a fridge that both deters casual theft and encourages playful, social interaction around food turning a utility into a social focal point. 
-### User Needs and Constraints 
-**Security:** low-effort, reliable way to protect personal food without annoying authentication for frequent legitimate access.
+![Early Concept Use Case](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/use%20case.jpeg)
 
-**Social Need:** lightweight, non-intrusive prompts that nudge people to look up, move, interact and share codes with their friends. 
-
-**Technical Constraints:** must work in busy, low light, varied clothing/height/ different person poses; preserve privacy; be robust to spoofing; remain low friction for trusted users. 
-
-### How We Addressed It
-**Concept:** a smart-lock fridge that authenticates using camera-captured body poses converted into position vectors, creating a pose-based passcode.
-
-**Security Design Choice:** used spatial position vectors instead of face data to reduce biometric sensitivity and make passcodes harder to spoof with static photos. Authentication requires a sequence of poses to raise entropy. 
-
-**Social Design Choices:** framed the login process as a short, playful "pose challenge" that appears on a small screen; future planned option for cooperative poses (multiple people). 
-
-**Usability Measures:** implemented tolerance windows for vector matching (80%) to allow natural variance, quick short pose sequences to limit time cost (9 seconds).
-
-**Privacy And Ethics:** stored only abstracted post-vectors in an on-device database and one image of the person. 
+We identified several user needs and constraints. Security was paramount: users wanted a reliable way to protect their food without cumbersome authentication. Socially, we saw an opportunity for lightweight, non-intrusive prompts that would nudge people to look up, move, interact, and share codes with friends. Technically, our solution needed to work in busy, low-light environments, accommodate varied clothing and body types, and preserve privacy while remaining robust against spoofing and low friction for trusted users.
 
 
+Our concept was a smart-lock fridge that authenticates users through camera-captured body poses, converted into position vectors to create a pose-based passcode. To enhance security, we used spatial position vectors instead of face data, reducing biometric sensitivity and making passcodes harder to spoof. Authentication required a sequence of poses, increasing entropy and security. The login process was framed as a short, playful “pose challenge” on a small screen, with future plans for cooperative poses involving multiple people. Usability was a priority: we implemented tolerance windows for vector matching to allow natural variance, and kept pose sequences quick to minimize time cost. Privacy and ethics were central, so we stored only abstracted pose vectors and a single image per user, all on-device.
 
-## Process
-TODO: REMOVE WHEN DONE [how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.]
+Our design process was highly iterative, shaped by both contextual user research and academic literature. We began by surveying fridge usage across the UQ campus, noting which fridges were most popular and when. Academic research guided us, especially theories of embodied interaction (Dourish, 2001), which encourage intuitive, physical engagement with technology, and design for trust (Söderberg, 2021), which emphasizes transparency and visible cues to promote shared responsibility. Studies of communal fridges suggested that success depends more on social signaling and mutual respect than on strict access control.
 
-### Research 
-Our process began with both contextual user research and academic literature review. We surveyed usage habits of fridges across the UQ campus, noting which fridges saw the most use and when. Academic research focused on:
-* Embodied Interaction (Dourish, 2001): Encourages intuitive, physical engagement with technology.
-* Design for Trust (Söderberg, 2021): Emphasizes transparency and visible cues to promote shared responsibility.
-* Communal Fridge Studies: Suggest that success depends on social signaling and mutual respect, not just strict access control.
+Prototyping was central to our approach. We started with roleplay and mock-ups, using a real fridge and inviting participants to imagine unlocking slots with gestures. This low-tech method encouraged creative interpretation and surfaced early concerns about privacy and gesture imitation. Next, we built a cardboard door prototype, which brought us closer to the final product and allowed for more realistic roleplay. Our third iteration was a wireframe prototype, enabling users to test form, placement, and interaction flow. Feedback from these sessions led us to probe deeper into issues of trust, body language, and accessibility. Finally, we developed a functional prototype: a full-scale build with an integrated screen, locking mechanism, and a Raspberry Pi-based gesture recognition system powered by machine learning. This allowed for realistic testing of the gesture-to-unlock interaction and provided valuable insights into usability and security.
 
-TODO: Can we have an image of like a collage of surveys?
+As our design evolved, we identified key opportunities for improvement. One major insight was the need for individual doors for each slot in the fridge, rather than a single shared door. This would allow users to secure their food independently, reducing confusion and enhancing accountability. It also supports more granular access control, aligning with feedback about ownership and privacy. We also envisioned customizable displays above each slot, enabling users to personalize their storage space, display messages, or share access codes. These displays could foster social interaction and make the system more playful and engaging.
 
-### Prototyping and Iterative Design 
-Our design process was highly iterative, moving through three main prototype stages:
-Iteration 1: Roleplay / Mock-Up
-We started with a low-tech, acted scenario using a real fridge. Participants imagined performing gestures to unlock it, which encouraged creative interpretation without technical constraints.
-TODO: Add Image of participants roleplaying gesture-based access & Caption
+User testing and research directly shaped our design. We introduced chained gestures for improved security and to reduce gesture “theft.” A front-facing screen was added to provide clear feedback and transparency, aligning with trust-building principles. Sound and light cues were implemented to create a more responsive, human-like interaction loop, and the physical presence of the fridge was refined based on embodied interaction theory to enhance the performative nature of gesture input.
 
-Iteration 2: Carboard Door Low Fidelity Prototype
-Outside of using a real fridge we used a cardboard door to create a low fidelity prototype which used to do a role play that is closer to the final product.
+Ethical considerations were central throughout. We prioritized transparency in data collection and its purpose, and gave participants control over visibility and identity. Privacy adjustments included chained gestures for security, no unnecessary personal data collection, and automatic deletion of item photos once food was removed. However, some limitations remain. Some users were uneasy about gesture visibility and potential imitation, and concerns were raised about names or photos being displayed with stored items. The system may not be suitable for environments with very low mutual trust, such as prisons or fully public spaces.
 
-Iteration 3: Wireframe Prototype
-Next, we built a wireframe prototype. This allowed users to test form, placement, and interaction flow. Feedback led us to probe deeper into trust, body language, and accessibility.
-TODO: Add image of wireframe prototype
-
-Iteration 4: Functional Prototype
-Our final prototype was a full-scale build with an integrated screen, locking mechanism, and a Raspberry Pi-based gesture recognition system using machine learning. This enabled realistic testing of the gesture-to-unlock interaction.
-TODO: Add image of people using our demo from the day or just an image from the day
-
-Future Evolution of Design
-As our design evolved, we identified key opportunities for improvement:
-
-Individual Doors for Each Slot:
-Rather than a single fridge door, we envisioned a system where each slot in the 3x3 fridge grid has its own door. This would allow users to secure their food independently, reducing confusion and enhancing accountability. It also supports more granular access control, aligning with feedback about ownership and privacy.
-
-Customizable Displays for Each Slot:
-We also wanted to add a customizable display above each slot. This would allow users to personalize their storage space, display messages, or share access codes. Such displays could foster social interaction and make the system more playful and engaging.
-
-### Design Evolution & Key Insights 
-User testing and research directly shaped our design:
-* Chained Gestures: Introduced for improved security and to reduce gesture “theft.”
-* Front-Facing Screen: Added for clear feedback and transparency, aligning with trust-building principles.
-* Sound and Light Cues: Implemented to create a more responsive, human-like interaction loop.
-* Physical Presence: Refined based on embodied interaction theory to enhance the performative nature of gesture input.
-
-### Ethics, Privacy & Limitations 
-Ethical considerations were central throughout:
-* Transparency: Clear communication about data collection and its purpose.
-* User Control: Participants could control visibility and identity.
-* Privacy Adjustments: Chained gestures for security, no unnecessary personal data collection, and automatic deletion of item photos once food is removed.
-
-Limitations:
-* Some users were uneasy about gesture visibility and potential imitation.
-* Concerns about names/photos being displayed with stored items.
-* The system may not be suitable for environments with very low mutual trust (e.g., prisons, fully public spaces).
-
-### Conclusion 
-Through iterative prototyping and continuous refinement, our team developed a gesture-based fridge access system that balances accountability, privacy, and social connection. By envisioning individual slot doors and customizable displays, we aim to further enhance user autonomy and engagement in future iterations. 
+Through iterative prototyping and continuous refinement, our team developed a gesture-based fridge access system that balances accountability, privacy, and social connection. By envisioning individual slot doors and customizable displays, we aim to further enhance user autonomy and engagement in future iterations.
 
 ## Who did what
