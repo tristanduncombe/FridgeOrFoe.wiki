@@ -50,11 +50,14 @@ Iteration 1: Roleplay / Mock-Up
 We started with a low-tech, acted scenario using a real fridge. Participants imagined performing gestures to unlock it, which encouraged creative interpretation without technical constraints.
 TODO: Add Image of participants roleplaying gesture-based access & Caption
 
-Iteration 2: Cardboard Low-Fidelity Prototype
+Iteration 2: Carboard Door Low Fidelity Prototype
+Outside of using a real fridge we used a cardboard door to create a low fidelity prototype which used to do a role play that is closer to the final product.
+
+Iteration 3: Wireframe Prototype
 Next, we built a wireframe prototype. This allowed users to test form, placement, and interaction flow. Feedback led us to probe deeper into trust, body language, and accessibility.
 TODO: Add image of wireframe prototype
 
-Iteration 3: Functional Prototype
+Iteration 4: Functional Prototype
 Our final prototype was a full-scale build with an integrated screen, locking mechanism, and a Raspberry Pi-based gesture recognition system using machine learning. This enabled realistic testing of the gesture-to-unlock interaction.
 TODO: Add image of people using our demo from the day or just an image from the day
 
