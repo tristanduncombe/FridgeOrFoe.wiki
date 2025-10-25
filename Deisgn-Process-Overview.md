@@ -10,8 +10,9 @@
 ## Summary
 what is the problem/opportunity space and how did you address it?
 ### Problem and Opportunity Space 
-The problem: shared fridges in communal eating areas suffer from petty food theft and low social interaction; people often sit alone looking at phones rather than engaging with others. 
-The opportunity: design a fridge that both deters casual theft and encourages playful, social interaction around food turning a utility into a social focal point. 
+**The problem:** shared fridges in communal eating areas suffer from petty food theft and low social interaction; people often sit alone looking at phones rather than engaging with others. 
+
+**The opportunity:** design a fridge that both deters casual theft and encourages playful, social interaction around food turning a utility into a social focal point. 
 ### User Needs and Constraints 
 **Security:** low-effort, reliable way to protect personal food without annoying authentication for frequent legitimate access.
 
