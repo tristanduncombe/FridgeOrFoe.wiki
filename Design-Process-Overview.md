@@ -1,7 +1,5 @@
 ## Conference Poster & Promotional Materials
 
-[Link to diagram in Github Repo](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/Fridge%20or%20Foe%20Diagram.jpg)
-
 [Link to poster](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/posters/A2%20Portrait%20Poster.pdf)
 
 [Link to brochure](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/posters/Brochure.pdf)
@@ -16,9 +14,9 @@ Shared fridges in communal eating areas often suffer from petty food theft and l
 
 We identified several user needs and constraints. Security was paramount: users wanted a reliable way to protect their food without cumbersome authentication. Socially, we saw an opportunity for lightweight, non-intrusive prompts that would nudge people to look up, move, interact, and share codes with friends. Technically, our solution needed to work in busy, low-light environments, accommodate varied clothing and body types, and preserve privacy while remaining robust against spoofing and low friction for trusted users.
 
-
-
 Our concept was a smart-lock fridge that authenticates users through camera-captured body poses, converted into position vectors to create a pose-based passcode. To enhance security, we used spatial position vectors instead of face data, reducing biometric sensitivity and making passcodes harder to spoof. Authentication required a sequence of poses, increasing entropy and security. The login process was framed as a short, playful “pose challenge” on a small screen, with future plans for cooperative poses involving multiple people. Usability was a priority: we implemented tolerance windows for vector matching to allow natural variance, and kept pose sequences quick to minimize time cost. Privacy and ethics were central, so we stored only abstracted pose vectors and a single image per user, all on-device.
+
+![Process Diagram](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/Fridge%20or%20Foe%20Diagram.jpg)
 
 Our design process was highly iterative, shaped by both contextual user research and academic literature. We began by surveying fridge usage across the UQ campus, noting which fridges were most popular and when. Academic research guided us, especially theories of embodied interaction (Dourish, 2001), which encourage intuitive, physical engagement with technology, and design for trust (Söderberg, 2021), which emphasizes transparency and visible cues to promote shared responsibility. Studies of communal fridges suggested that success depends more on social signaling and mutual respect than on strict access control.
 
