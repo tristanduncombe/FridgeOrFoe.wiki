@@ -19,9 +19,10 @@ The opportunity: design a fridge that both deters casual theft and encourages pl
 ### How We Addressed It
 ** Concept: ** a smart-lock fridge that authenticates using camera-captured body poses converted into position vectors, creating a pose-based passcode.
 ** Security Design Choice: ** used spatial position vectors instead of face data to reduce biometric sensitivity and make passcodes harder to spoof with static photos. Authentication requires a sequence of poses to raise entropy. 
-** Social Design Choices: ** framed the login process as a short, playful "pose challenge" that appears on a small screeen; future planned option for cooperative poses (multiple people). 
+** Social Design Choices: ** framed the login process as a short, playful "pose challenge" that appears on a small screen; future planned option for cooperative poses (multiple people). 
 ** Usability Measures: ** implemented tolerance windows for vector matching (80%) to allow natural variance, quick short pose sequences to limit time cost (9 seconds).
-** Privacy And Ethics: ** stored only abstracted post-vectors in an on-device db and one image of the person. 
+** Privacy And Ethics: ** stored only abstracted post-vectors in an on-device database and one image of the person. 
+
 
 
 ## Process
