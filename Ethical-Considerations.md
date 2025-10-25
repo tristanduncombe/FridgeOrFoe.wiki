@@ -11,13 +11,17 @@ In alignment with privacy best practices, the system stores only essential data.
 - All stored data is secured using appropriate encryption and access controls.
 
 ### 4. Voluntary Participation and Consent
-User participation in the camera-based access system is strictly opt-in. The camera is activated only when the user initiates an interaction—such as selecting “take out” or “put in”—ensuring that no passive or background recording occurs without explicit user intent.
+User participation in the camera-based access system is strictly opt-in. The camera is activated only when the user initiates an interaction—such as selecting “take out” or “put in” ensuring that no passive or background recording occurs without explicit user intent.
 
 ### 5. Fairness in Pose Recognition
-The system is designed to accommodate a wide range of body types, mobility levels, and cultural gesture norms. Care is taken to select pose recognition models that have been evaluated for fairness and inclusivity, avoiding algorithms with known biases or discriminatory performance across demographic groups. The final chosen system was MediaPipe after researching if it fits our use case and criteria. https://ai.google.dev/edge/mediapipe/solutions/guide
+The system is designed to accommodate a wide range of body types, mobility levels, and cultural gesture norms. Care is taken to select pose recognition models that have been evaluated for fairness and inclusivity, avoiding algorithms with known biases or discriminatory performance across demographic groups. The final chosen system was MediaPipe [1] after researching if it fits our use case and criteria.
 
 ### 6. Accessibility and Edge Cases
 Recognizing that users may have physical disabilities or limitations, the pose recognition algorithm is calibrated to allow for reasonable variation in gesture execution. This ensures that minor discrepancies or non-standard poses do not result in exclusion or access failure.
 
 ### 7. Ethical Training Data Use
 The underlying AI models must be trained on diverse datasets that reflect a broad spectrum of human appearances and behaviors. Particular attention is paid to avoiding datasets that reinforce racial, gender, or cultural biases. The selection of models and training sources is guided by ethical AI principles and documented fairness benchmarks.
+
+### References 
+[1] Google, “MediaPipe Solutions guide | Edge,” Google for Developers. https://ai.google.dev/edge/mediapipe/solutions/guide
+‌
