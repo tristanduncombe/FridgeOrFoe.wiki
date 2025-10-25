@@ -6,7 +6,7 @@ Camera systems may inadvertently record bystanders or environmental details beyo
 
 ### 3. Data Minimization and Security
 In alignment with privacy best practices, the system stores only essential data. Specifically:
-- One reference image is retained for slot access verification.
+- One reference image is retained for display purposes.
 - Pose-based comparisons are conducted using extracted position vectors rather than full video or image sequences.
 - All stored data is secured using appropriate encryption and access controls.
 
