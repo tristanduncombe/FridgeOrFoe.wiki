@@ -85,4 +85,7 @@ Limitations:
 * Concerns about names/photos being displayed with stored items.
 * The system may not be suitable for environments with very low mutual trust (e.g., prisons, fully public spaces).
 
+### Conclusion 
+Through iterative prototyping and continuous refinement, our team developed a gesture-based fridge access system that balances accountability, privacy, and social connection. By envisioning individual slot doors and customizable displays, we aim to further enhance user autonomy and engagement in future iterations. 
+
 ## Who did what
