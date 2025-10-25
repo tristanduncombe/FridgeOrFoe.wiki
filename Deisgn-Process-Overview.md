@@ -8,7 +8,7 @@
 ## Link To Deployed Version
 
 ## Summary
-what is the problem/opportunity space and how did you address it?
+TODO: REMOVE WHEN DONE [what is the problem/opportunity space and how did you address it?]
 ### Problem and Opportunity Space 
 **The problem:** shared fridges in communal eating areas suffer from petty food theft and low social interaction; people often sit alone looking at phones rather than engaging with others. The is also an issue with identifying who owns what.
 
@@ -34,9 +34,7 @@ what is the problem/opportunity space and how did you address it?
 
 
 ## Process
-how did you tackle this problem? Use images and extended captions to explain
-the design process and how your ideas evolved. Mention any limitations and relevant
-theory.
+TODO: REMOVE WHEN DONE [how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.]
 
 ### Research 
 Our process began with both contextual user research and academic literature review. We surveyed usage habits of fridges across the UQ campus, noting which fridges saw the most use and when. Academic research focused on:
