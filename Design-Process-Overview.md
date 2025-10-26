@@ -7,6 +7,8 @@
 [Link to KickStarter video](https://www.youtube.com/watch?v=kCmjvBH8Df4)
 ## [Link To Deployed Version](https://fridge.tristanduncombe.com)
 
+Please note that this is only deployed on the cloud as a demonstrator, in the real product, this would be run on hardware, but unfortunately, the Raspberry Pi 5 we procured did not support the ML model needed.
+
 ## Problem
 Shared fridges in communal eating areas often suffer from petty food theft and low social interaction. People tend to sit alone, absorbed in their phones, and there’s frequent confusion about food ownership. This project set out to transform the fridge from a mere utility into a social focal point—deterring casual theft while encouraging playful, meaningful interaction around food.
 
