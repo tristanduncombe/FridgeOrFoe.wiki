@@ -5,7 +5,7 @@
 [Link to brochure](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/posters/Brochure.pdf)
 
 [Link to KickStarter video](https://www.youtube.com/watch?v=kCmjvBH8Df4)
-## [Link To Deployed Version](fridge.tristanduncombe.com)
+## [Link To Deployed Version](https://fridge.tristanduncombe.com)
 
 ## Summary
 Shared fridges in communal eating areas often suffer from petty food theft and low social interaction. People tend to sit alone, absorbed in their phones, and there’s frequent confusion about food ownership. This project set out to transform the fridge from a mere utility into a social focal point—deterring casual theft while encouraging playful, meaningful interaction around food.
