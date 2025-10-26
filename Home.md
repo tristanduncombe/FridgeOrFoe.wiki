@@ -6,6 +6,6 @@ To view how we built Fridge Or Foe, our design process, our research, and our fe
 
 If you are interested in the main ethical considerations behind Fridge Or Foe, visit the [ethical considerations' wiki](https://github.com/tristanduncombe/FridgeOrFoe/wiki/Ethical-Considerations).
 
-Otherwise, you can view our Week 8 Stand Up and Week 10 Stand Up.
+Otherwise, you can view our [Stand Up Week 8](https://github.com/tristanduncombe/FridgeOrFoe/wiki/Stand-Up-Week-8) and [Stand Up Week 10](https://github.com/tristanduncombe/FridgeOrFoe/wiki/Stand-Up-Week-10).
 
 The content contained within this wiki is a summation of our work complete across the entire semester. 
