@@ -22,7 +22,7 @@ Our concept was a smart lock fridge that authenticates users through camera capt
 
 Our design process was highly iterative, shaped by both contextual user research and academic literature. We began by surveying fridge usage across the University of Queensland (UQ) campus, noting which fridges were most popular and when. Academic research guided us, especially theories of embodied interaction (Dourish, 2001), which encourage intuitive, physical engagement with technology, and design for trust (Söderberg, 2021), which emphasizes transparency and visible cues to promote shared responsibility. Studies of communal fridges suggested that success depends more on social signaling and mutual respect than on strict access control.
 
-## Prototpying
+## Prototyping
 
 Prototyping was central to our approach. We started with roleplay and mockups, using a real fridge and inviting participants to imagine unlocking slots with gestures. This low-tech method encouraged creative interpretation and surfaced early concerns about privacy and gesture imitation. Next, we built a cardboard door prototype, which brought us closer to the final product and allowed for more realistic roleplay. Our third iteration was a wireframe prototype, enabling users to test form, placement, and interaction flow. Feedback from these sessions led us to probe deeper into issues of trust, body language, and accessibility. Finally, we developed a functional prototype: a full-scale build with an integrated screen, locking mechanism, and a Raspberry Pi based gesture recognition system powered by machine learning. This allowed for realistic testing of the gesture to unlock interaction and provided valuable insights into usability and security.
 
