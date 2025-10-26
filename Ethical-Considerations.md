@@ -9,6 +9,7 @@ In alignment with privacy best practices, the system stores only essential data.
 - One reference image is retained for display purposes.
 - Pose-based comparisons are conducted using extracted position vectors rather than full video or image sequences.
 - All stored data is secured using appropriate encryption and access controls.
+- This follows similar reccomendations poised by a 2008 security report suggesting storing compact feature representations (templates/vectors) instead of raw images and employing encryption and access controls to reduce reversibility and breach impact. (Jain, Nandakumar, & Nagar, 2008).
 
 ### 4. Voluntary Participation and Consent
 User participation in the camera-based access system is strictly opt-in. The camera is activated only when the user initiates an interaction—such as selecting “take out” or “put in” ensuring that no passive or background recording occurs without explicit user intent.
@@ -24,4 +25,5 @@ The underlying AI models must be trained on diverse datasets that reflect a broa
 
 ### References 
 [1] Google, “MediaPipe Solutions guide | Edge,” Google for Developers. https://ai.google.dev/edge/mediapipe/solutions/guide
+[3] Jain, A. K., Nandakumar, K., & Nagar, A. (2008). Biometric template security. EURASIP Journal on Advances in Signal Processing, 2008,   #########579416.
 ‌
