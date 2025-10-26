@@ -43,4 +43,4 @@ Tristan Duncombe - Development & Architecture - Wiki Writing
 
 Pramith Kodali - Frontend Development - Wiki Writing
 
-Cheuk Tung Eden Lau (Eden) - Contextual & User Research/Writing - Storyboard/Brochure/Poster
+Cheuk Tung Eden Lau - Contextual & User Research/Writing - Storyboard/Brochure/Poster
