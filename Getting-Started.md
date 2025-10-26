@@ -1,5 +1,3 @@
-# Getting Started — FridgeOrFoe
-
 This short guide helps you get FridgeOrFoe running locally and explains the common development and troubleshooting steps.
 
 ## Prerequisites
