@@ -1,1 +1,1 @@
-FridgeOrFoe by $`\sqrt-1`$ Friends • [Design Process Overview](https://github.com/tristanduncombe/FridgeOrFoe/wiki/Design-Process-Overview) • (Ethical Considerations)[https://github.com/tristanduncombe/FridgeOrFoe/wiki/Ethical-Considerations] • [Website](https://fridge.tristanduncombe.com)
+FridgeOrFoe by $`\sqrt-1`$ Friends • [Design Process Overview](https://github.com/tristanduncombe/FridgeOrFoe/wiki/Design-Process-Overview) • [Ethical Considerations](https://github.com/tristanduncombe/FridgeOrFoe/wiki/Ethical-Considerations) • [Website](https://fridge.tristanduncombe.com)
