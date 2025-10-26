@@ -33,3 +33,5 @@ Ethical considerations were central throughout. We prioritized transparency in d
 Through iterative prototyping and continuous refinement, our team developed a gesture-based fridge access system that balances accountability, privacy, and social connection. By envisioning individual slot doors and customizable displays, we aim to further enhance user autonomy and engagement in future iterations.
 
 ## Who did what
+Tristan Duncombe - Development & Architecture - Wiki Writing
+Pramith Kodali - Frontend Development - Wiki Writing
