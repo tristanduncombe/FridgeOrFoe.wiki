@@ -24,6 +24,7 @@ Recognizing that users may have physical disabilities or limitations, the pose r
 The underlying AI models must be trained on diverse datasets that reflect a broad spectrum of human appearances and behaviors. Particular attention is paid to avoiding datasets that reinforce racial, gender, or cultural biases. The selection of models and training sources is guided by ethical AI principles and documented fairness benchmarks.
 
 ### References 
-[1] Google, “MediaPipe Solutions guide | Edge,” Google for Developers. https://ai.google.dev/edge/mediapipe/solutions/guide
+[1] Google, “MediaPipe Solutions guide | Edge,” Google for Developers. https://ai.google.dev/edge/mediapipe/solutions/guide.  
+
 [3] Jain, A. K., Nandakumar, K., & Nagar, A. (2008). Biometric template security. EURASIP Journal on Advances in Signal Processing, 2008,   #########579416.
 ‌
