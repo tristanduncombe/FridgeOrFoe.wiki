@@ -1,4 +1,7 @@
 # User Testing Insights (21 Oct 2025)
+
+> This synthesis summarises the insights from our most recent user testing session (21 Oct 2025). Earlier sessions informed low-fidelity prototypes but were not fully transcribed.
+
 We conducted short role-play and interview sessions with users within our demographic to evaluate the concept of gesture-based unlocking.
 
 Participants showed mixed feelings of enjoyment and self-consciousness when performing poses in semi-public spaces.
