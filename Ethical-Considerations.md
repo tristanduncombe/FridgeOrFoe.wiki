@@ -2,7 +2,7 @@
 Users must be clearly informed when camera-based sensing is active. This is achieved by displaying a live camera feed on the interface whenever the system is engaged, providing immediate visual confirmation that image capture is occurring.
 
 ### 2. Ambient Capture and Privacy Protection
-Camera systems may inadvertently record bystanders or environmental details beyond the intended subject. To mitigate this, the camera’s field of view has been deliberately narrowed to focus solely on the user’s interaction zone, reducing the likelihood of unintended data capture.
+Camera systems may inadvertently record bystanders or environmental details beyond the intended subject. To mitigate this, the camera’s field of view has been deliberately narrowed to focus solely on the user’s interaction zone, reducing the likelihood of unintended data capture. This decisions is backed by an excerpt from 'Privacy Design Strategies' (Hoepman, 2014) stating that “The most basic privacy design strategy is MINIMISE… The amount of personal data that is processed should be restricted to the minimal amount possible,”. This supports our measures to reduce capture at the source to avoid incidental bystander collection.
 
 ### 3. Data Minimization and Security
 In alignment with privacy best practices, the system stores only essential data. Specifically:
@@ -25,6 +25,8 @@ The underlying AI models must be trained on diverse datasets that reflect a broa
 
 ### References 
 [1] Google, “MediaPipe Solutions guide | Edge,” Google for Developers. https://ai.google.dev/edge/mediapipe/solutions/guide.  
+
+[2] Hoepman, J.-H., “Privacy Design Strategies,” arXiv. https://arxiv.org/abs/1210.6621. 
 
 [3] Jain, A. K., Nandakumar, K., & Nagar, A. (2008). Biometric template security. EURASIP Journal on Advances in Signal Processing, 2008,   #########579416.
 ‌
