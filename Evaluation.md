@@ -24,3 +24,7 @@ Interaction Clarity | Some confusion about photo timing and distance | Added on-
 Access Structure | Preference for individual compartments over one shared area | Shifted prototype to multi-slot “vending-style” layout
 
 Overall, these sessions validated that the current idea can encourage engagement, however, must balance fun with privacy/usability.
+
+## Next Steps
+
+Our user evaluations indicate that we should continue refining the balance between perceived security and the social aspects of the project. A key piece of feedback suggested adding a booth, similar to a traditional photo booth with a curtain, to enhance the sense of privacy and security in the FridgeOrFoe prototype. At the same time, it’s important to preserve the project’s social dimension. To that end, users also proposed implementing photo printing so that images can be shared with friends, reinforcing the photo booth metaphor. Additionally, the option to add stickers or cosmetic overlays to food photos was recommended for users who prefer not to have their faces displayed. These indicate the next steps to ideate upon our prototype to improve the outcomes our users seek.
