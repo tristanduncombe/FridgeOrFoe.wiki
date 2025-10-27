@@ -25,5 +25,8 @@ update design to better reflect research teams mockups
 Research Team: Keep conducting user testing 
 
 
-`<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vSfy3XNwduiyDZSm5cnpSz2n3nQ1-7TNYvsHn86bx_pPCd-DDOOUJng3ZYEdbP3obh7knPMhDJQWrna/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>`
+[![Slides preview](https://via.placeholder.com/960x569.png?text=Click+to+open+slides)](https://docs.google.com/presentation/d/e/2PACX-1vSfy3XNwduiyDZSm5cnpSz2n3nQ1-7TNYvsHn86bx_pPCd-DDOOUJng3ZYEdbP3obh7knPMhDJQWrna/pub?start=false&loop=false&delayms=3000)
+
+
+
 
