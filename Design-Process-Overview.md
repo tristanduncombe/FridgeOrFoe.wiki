@@ -30,12 +30,12 @@ Prototyping was central to our approach, consisting of multiple iterations/desig
 
 We started with roleplay and mockups, using a real fridge and inviting participants to imagine unlocking slots with gestures. This low-tech method encouraged creative interpretation and surfaced early concerns about privacy and gesture imitation. This first prototype was tested using a real fridge in UQ’s Central Library. This low-tech approach encouraged creative interpretation and helped us explore how people conceptualised gesture-based access without technical constraints, and also came with the added benefit of seeing how a user might interact with a more polished version of the product.
 **Finding:** Participants instinctively used exaggerated, playful motions, revealing the potential for gestures to act as social signals rather than mere authentication.
-![Low-fidelity user testing in Central Library](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/user-testing-1.jpeg)
+![Low-fidelity user testing in Central Library](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/user-testing-1.png)
 
 For the second iteration, we built a cardboard door prototype, which brought us closer to the final product and allowed for more realistic roleplay. This iteration was came with a wireframe prototype (on figma), enabling users to test form, placement, and interaction flow. Feedback from these sessions led us to probe deeper into issues of trust, body language, and accessibility. 
 **Finding:** Users expressed concern about the visibility of their gestures to bystanders, prompting us to consider privacy-aware positioning of the camera and screen as well as shorter, subtler motion sequences.
 
-![An early version of the third prototype next to V2](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/prototypes.jpeg)
+![An early version of the third prototype next to V2](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/prototypes.png)
 
 Finally, this brings us to our most advanced iteration, where we developed a more functional prototype: a full-scale build with an integrated screen, locking mechanism, and a Raspberry Pi based gesture recognition system powered by machine learning. This allowed for realistic testing of the gesture to unlock interaction and provided valuable insights into usability and security, simulating the intended user experience.
 **Finding:** Gesture recognition accuracy was acceptable, but often in need of "tuning". A potential path going forward is to engrain the tuning of sensitivty into the user experience, making it so that users set different parameters such as how many people to consider and how "loose" the algorithm should be.
