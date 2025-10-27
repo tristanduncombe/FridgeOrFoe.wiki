@@ -25,9 +25,9 @@ docker compose down
 ## Run services individually (dev)
 - API (local dev):
   1. cd api
-  2. create a virtualenv, install requirements
-  3. export any env vars (see Environment)
-  4. uvicorn main:app --reload --host 0.0.0.0 --port 8000
+  2. create a virtualenv, install requirements or uv sync
+  3. export any configruation the backend
+  4. uvicorn main:app --reload --host 0.0.0.0 --port 8000 or uv run fastapi dev main.py
 
 - UI (local dev):
   1. cd ui
@@ -47,15 +47,9 @@ docker compose down
 
 - Remove item:
   - UI uploads three attempt photos to POST /inventory/items/{id}/unlock.
-  - Backend compares fingerprints; on match it removes item and briefly unlocks.
+  - Backend compares fingerprints; on match, it removes item and briefly unlocks.
 
-## Important environment variables / config
-- CORS_ORIGINS — allowed origins for the API
-- UNLOCK_WINDOW_SECONDS — how long the lock stays open on success
-- UNLOCK_THRESHOLD — matching threshold used when comparing fingerprints
-- BACKEND_BASE_URL — used by the Pi client and UI proxy when running outside Docker
-
-Check `api/main.py` for defaults and runtime configuration.
+Check `api/main.py` for defaults and runtime configuration, you may need to change these to get it working.
 
 ## Persistence & uploads
 - Person photos are stored in the `api/images` directory inside the API container (mapped to Docker volume `api_images`).
