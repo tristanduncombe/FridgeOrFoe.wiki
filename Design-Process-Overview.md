@@ -42,6 +42,8 @@ Finally, this brings us to our most advanced iteration, where we developed a mor
 
 ![An early sketch of Prorotype 3](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/prototype-3-sketch.jpeg)
 
+![Prototype 3 on display at the exhibition](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/exhibit.png)
+
 ![Frequency Chart of Themes](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/Ferquency%20Pie%20Chart%20of%20Themes.jpg)
 
 As our design evolved, we identified key opportunities for improvement. One major insight was the need for individual doors for each slot in the fridge, rather than a single shared door. This would allow users to secure their food independently, reducing confusion and enhancing accountability. It also supports more granular access control, aligning with feedback about ownership and privacy. We also envisioned customisable displays above each slot, enabling users to personalise their storage space, display messages, or share access codes. These displays could foster social interaction and make the system more playful and engaging.
