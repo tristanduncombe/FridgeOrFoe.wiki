@@ -37,6 +37,8 @@ For the second iteration, we built a cardboard door prototype, which brought us 
 Finally, this brings us to our most advanced iteration, where we developed a more functional prototype: a full-scale build with an integrated screen, locking mechanism, and a Raspberry Pi based gesture recognition system powered by machine learning. This allowed for realistic testing of the gesture to unlock interaction and provided valuable insights into usability and security, simulating the intended user experience.
 **Finding:** Gesture recognition accuracy was acceptable, but often in need of "tuning". A potential path going forward is to engrain the tuning of sensitivty into the user experience, making it so that users set different parameters such as how many people to consider and how "loose" the algorithm should be.
 
+[An early sketch of Prorotype 3]()
+
 ![Frequency Chart of Themes](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/Ferquency%20Pie%20Chart%20of%20Themes.jpg)
 
 As our design evolved, we identified key opportunities for improvement. One major insight was the need for individual doors for each slot in the fridge, rather than a single shared door. This would allow users to secure their food independently, reducing confusion and enhancing accountability. It also supports more granular access control, aligning with feedback about ownership and privacy. We also envisioned customisable displays above each slot, enabling users to personalise their storage space, display messages, or share access codes. These displays could foster social interaction and make the system more playful and engaging.
