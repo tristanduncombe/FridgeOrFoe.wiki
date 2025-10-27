@@ -38,6 +38,7 @@ docker compose down
 - Pi client (test mode):
   - Edit BACKEND_BASE_URL in client/main.py then run:
     python client/main.py
+  - Note: The README now documents a cloud demo and clarifies that the client was tested on Raspberry Pi 5; the project assumes Pi 5+ for the libgpiod GPIO flow and the example uses GPIO pin 18.
 
 ## Common workflow (how the system behaves)
 - Add item:
@@ -70,8 +71,19 @@ Check `api/main.py` for defaults and runtime configuration.
 - Use the UI to exercise the add/remove flows; API docs at /docs allow manual requests and quick debugging.
 - For debugging fingerprint comparisons, upload known test photos and check logs in the API service.
 
+## Running Pi Client
+
+To run the Raspberry Pi client, you need to run the client
+
+```sh
+# You may need sudo dependent on pi config.
+python3 client/main.py
+```
+
+It must be a Raspberry Pi 5 and you should have your device (solenoid valve) using GPIO pin 18. See [main.py](client/main.py) for the specific PI configuration that was run for the demonstration. See the README for the cloud demo link and additional context.
+
 ## Links
-- README: ../README.md
+- README: ../README.md (contains an updated one-line project summary and a cloud demo link)
 - API source: api/main.py
 - Fingerprint utilities: api/src/password.py
 - UI entry: ui/app/page.tsx
