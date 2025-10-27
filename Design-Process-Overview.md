@@ -56,6 +56,25 @@ Ethical considerations were central throughout. We prioritised transparency in d
 
 Through iterative prototyping and continuous refinement, our team developed a gesture-based fridge access system that balances accountability, privacy, and social connection. By envisioning individual slot doors and customizable displays, we aim to further enhance user autonomy and engagement in future iterations.
 
+____________________
+Eds work:
+Ethical considerations were central throughout our work this semester. Overall, we prioritised transparency in data collection and its purpose, and gave participants control over visibility and identity. 
+
+* A committment to ensuring participants are informed about what data is being used and why. Future iterations would include on screen prompts explaining how gesture data is processed and stored, aligning with principles of transparency and informed consent (an “about data” page - or similar)
+* We acknowledge that gesture-based authentication may pose accessibility challenges for users with physical disabilities or limited range of motion. Future iterations could include alternative input methods or configurable gesture recognition thresholds to promote inclusivity. From our user testing, we gathered that an alternative locking method could be effective (non-gesture based)
+* All data was stored locally on the device rather than in the cloud to reduce external access risks. We treated security not as restriction but as respect for user boundaries, ensuring that no identifiable information leaves the physical context of the fridge.
+* We were mindful that linking food access to bodily performance could shift social dynamics, potentially pressuring users to “perform” gestures publicly. Our design thus aimed to balance playfulness with respect for personal comfort and social boundaries.
+* By promoting sharing and reducing food waste, the project aligns with environmental ethics. However, future iterations should consider the literature on the topic further.
+
+All in all, privacy adjustments included chained gestures for security, no unnecessary personal data collection, and automatic deletion of item photos once food was removed. However, some limitations remain. Some users were uneasy about gesture visibility and potential imitation, and concerns were raised about names or photos being displayed with stored items. The system may not be suitable for environments with very low mutual trust, such as prisons or fully public spaces. 
+
+
+
+
+_____________________
+
+
+
 ## Who did what
 Tristan Duncombe - Development & Architecture - Wiki Writing
 
