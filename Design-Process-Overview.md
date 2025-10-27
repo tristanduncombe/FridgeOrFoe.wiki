@@ -50,6 +50,12 @@ As our design evolved, we identified key opportunities for improvement. One majo
 
 Overall, each iteration involved informal testing with four to six participants recruited from UQ common areas, providing feedback on comfort, legibility, and perceived security. Across all iterations, the transition from imaginative roleplay to functional testing highlighted how embodiment and feedback loops shape user trust. Specifically, we introduced chained gestures for improved security and to reduce gesture “theft.” A front facing screen was added to provide clear feedback and transparency, aligning with trust building principles. Sound and light cues were implemented to create a more responsive, human like interaction loop, and the physical presence of the fridge was refined based on embodied interaction theory to enhance the performative nature of gesture input. Future iterations would explore multi user cooperative gestures ("multiplayer gestures") and independent slot locking mechanisms (each "slot" has its own locking system) to further support social connection, while also addressing our initial problem space of theft. 
 
+## Ethical Considerations
+
+Ethical considerations were central throughout. We prioritised transparency in data collection and its purpose, and gave participants control over visibility and identity. Privacy adjustments included chained gestures for security, no unnecessary personal data collection, and automatic deletion of item photos once food was removed. However, some limitations remain. Some users were uneasy about gesture visibility and potential imitation, and concerns were raised about names or photos being displayed with stored items. The system may not be suitable for environments with very low mutual trust, such as prisons or fully public spaces.
+
+Through iterative prototyping and continuous refinement, our team developed a gesture-based fridge access system that balances accountability, privacy, and social connection. By envisioning individual slot doors and customizable displays, we aim to further enhance user autonomy and engagement in future iterations.
+
 ## Who did what
 Tristan Duncombe - Development & Architecture - Wiki Writing
 
