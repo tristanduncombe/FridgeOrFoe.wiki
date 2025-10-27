@@ -28,5 +28,6 @@ The underlying AI models must be trained on diverse datasets that reflect a broa
 
 [2] Hoepman, J.-H., “Privacy Design Strategies,” arXiv. https://arxiv.org/abs/1210.6621. 
 
-[3] Jain, A. K., Nandakumar, K., & Nagar, A. (2008). Biometric template security. EURASIP Journal on Advances in Signal Processing, 2008,   #########579416.
-‌
+[3] Jain, A. K., Nandakumar, K., & Nagar, A., “Biometric Template Security,” EURASIP Journal on Advances in Signal Processing. http://biometrics.cse.msu.edu/Publications/SecureBiometrics/JainNandakumarNagar_TemplateSecuritySurvey_EURASIP08.pdf​
+
+
