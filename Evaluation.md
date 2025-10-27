@@ -4,10 +4,10 @@
 
 We conducted short role-play and interview sessions with users within our demographic to evaluate the concept of gesture-based unlocking.
 
-<img width="156" height="131" alt="Group 5" src="https://github.com/user-attachments/assets/8642c6d0-b988-4603-ab05-5eb578d55725" />
-<img width="134" height="119" alt="Screenshot 2025-10-20 at 2 44 32 pm 1" src="https://github.com/user-attachments/assets/cc6f4d11-e62b-4fab-90de-63601f84133a" />
-<img width="126" height="113" alt="Screenshot 2025-10-20 at 2 45 00 pm 1" src="https://github.com/user-attachments/assets/8e767739-449d-44e5-b849-7d958f869406" />
-<img width="144" height="114" alt="Screenshot 2025-10-20 at 2 46 08 pm 1" src="https://github.com/user-attachments/assets/cfd47112-8609-476a-a5a2-fe589a1d7c51" />
+<img width="156" height="131" alt="Group 5" src="https://github.com/user-attachments/assets/1a9135c0-82cc-40b4-99bd-4e7bb3cfa2b0" />
+<img width="134" height="119" alt="Screenshot 2025-10-20 at 2 44 32 pm 1" src="https://github.com/user-attachments/assets/52445bcc-8a0e-4079-85fa-399001dd036e" />
+<img width="88" height="102" alt="Screenshot 2025-10-20 at 2 52 25 pm 1" src="https://github.com/user-attachments/assets/195e366e-5520-4dac-b00f-cc305610d933" />
+
 
 
 Participants showed mixed feelings of enjoyment and self-consciousness when performing poses in semi-public spaces.
