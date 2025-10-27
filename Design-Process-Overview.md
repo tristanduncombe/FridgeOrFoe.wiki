@@ -46,3 +46,7 @@ Tristan Duncombe - Development & Architecture - Wiki Writing
 Pramith Kodali - Frontend Development - Wiki Writing
 
 Cheuk Tung Eden Lau - Contextual & User Research/Writing - Storyboard/Brochure/Poster
+
+Edward Sankey - User Research, Consolidation of Design Process & Creation of Large-Scale Cardboard Prototype
+
+Jonty Hood - Poster Design, User Research, Creation of Kickstarter Video - Wiki Editing
