@@ -42,7 +42,6 @@ Finally, this brings us to our most advanced iteration, where we developed a mor
 
 ![An early sketch of Prorotype 3](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/prototype-3-sketch.jpeg)
 
-![Prototype 3 on display at the exhibition](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/exhibit.png)
 
 ![Frequency Chart of Themes](https://github.com/tristanduncombe/FridgeOrFoe/blob/main/images/Ferquency%20Pie%20Chart%20of%20Themes.jpg)
 
